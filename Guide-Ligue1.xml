@@ -1,0 +1,1978 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+  <channel id="Ligue1Plus.fr">
+    <display-name lang="fr">Ligue 1+ - Tous les matchs</display-name>
+    <icon src="https://nsm09.casimages.com/img/2025/08/11//25081109241023917918624310.png" />
+    <url>ligue1plus.fr</url>
+  </channel>
+  <channel id="Ligue1Plus-M1.fr">
+    <display-name lang="fr">Ligue 1+ - Match du vendredi 20h45</display-name>
+    <icon src="https://nsm09.casimages.com/img/2025/08/11//25081109241023917918624310.png" />
+    <url>ligue1plus.fr</url>
+  </channel>
+  <channel id="Ligue1Plus-M2.fr">
+    <display-name lang="fr">Ligue 1+ - Match du samedi 19h00</display-name>
+    <icon src="https://nsm09.casimages.com/img/2025/08/11//25081109241023917918624310.png" />
+    <url>ligue1plus.fr</url>
+  </channel>
+  <channel id="Ligue1Plus-M3.fr">
+    <display-name lang="fr">Ligue 1+ - Match du samedi 21h05</display-name>
+    <icon src="https://nsm09.casimages.com/img/2025/08/11//25081109241023917918624310.png" />
+    <url>ligue1plus.fr</url>
+  </channel>
+  <channel id="Ligue1Plus-M4.fr">
+    <display-name lang="fr">Ligue 1+ - Match du dimanche 15h00</display-name>
+    <icon src="https://nsm09.casimages.com/img/2025/08/11//25081109241023917918624310.png" />
+    <url>ligue1plus.fr</url>
+  </channel>
+  <channel id="Ligue1Plus-M5.fr">
+    <display-name lang="fr">Ligue 1+ - Match 1 du Multiplex du dimanche 17h15</display-name>
+    <icon src="https://nsm09.casimages.com/img/2025/08/11//25081109241023917918624310.png" />
+    <url>ligue1plus.fr</url>
+  </channel>
+  <channel id="Ligue1Plus-M6.fr">
+    <display-name lang="fr">Ligue 1+ - Match 2 du Multiplex du dimanche 17h15</display-name>
+    <icon src="https://nsm09.casimages.com/img/2025/08/11//25081109241023917918624310.png" />
+    <url>ligue1plus.fr</url>
+  </channel>
+  <channel id="Ligue1Plus-M7.fr">
+    <display-name lang="fr">Ligue 1+ - Match 3 du Multiplex du dimanche 17h15</display-name>
+    <icon src="https://nsm09.casimages.com/img/2025/08/11//25081109241023917918624310.png" />
+    <url>ligue1plus.fr</url>
+  </channel>
+  <channel id="Ligue1Plus-M8.fr">
+    <display-name lang="fr">Ligue 1+ - Match du dimanche 20h45</display-name>
+    <icon src="https://nsm09.casimages.com/img/2025/08/11//25081109241023917918624310.png" />
+    <url>ligue1plus.fr</url>
+  </channel>
+  <programme start="20250816000000 +0200" stop="20250816060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Monaco / Le Havre à 19h00</title>
+  </programme>
+  <programme start="20250816060000 +0200" stop="20250816120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Monaco / Le Havre à 19h00</title>
+  </programme>
+  <programme start="20250816120000 +0200" stop="20250816180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Monaco / Le Havre à 19h00</title>
+  </programme>
+  <programme start="20250816180000 +0200" stop="20250816185000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Monaco / Le Havre à 19h00</title>
+  </programme>
+  <programme start="20250816185000 +0200" stop="20250816190000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Monaco / Le Havre</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Louis-II
+Arbitre : Ruddy BUQUET</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250816190000 +0200" stop="20250816210000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Monaco / Le Havre</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Louis-II
+Arbitre : Ruddy BUQUET</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816210000 +0200" stop="20250816210500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Nice / Toulouse à 21h05</title>
+  </programme>
+  <programme start="20250816210500 +0200" stop="20250816230500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Nice / Toulouse</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Allianz Riviera
+Arbitre : Thomas LEONARD</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816230500 +0200" stop="20250816233500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Après-match Nice / Toulouse</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Allianz Riviera
+Arbitre : Thomas LEONARD</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250816233500 +0200" stop="20250817000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Lyon demain à 00h00</title>
+  </programme>
+  <programme start="20250817000000 +0200" stop="20250817020000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Lens / Lyon</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Bollaert-Delelis
+Arbitre : Romain LISSORGUE</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250817020000 +0200" stop="20250817080000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Brest / Lille à 15h00</title>
+  </programme>
+  <programme start="20250817080000 +0200" stop="20250817140000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Brest / Lille à 15h00</title>
+  </programme>
+  <programme start="20250817140000 +0200" stop="20250817145000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Brest / Lille à 15h00</title>
+  </programme>
+  <programme start="20250817145000 +0200" stop="20250817150000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Brest / Lille</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Francis-Le Blé
+Arbitre : Clément TURPIN</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250817150000 +0200" stop="20250817170000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Brest / Lille</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Francis-Le Blé
+Arbitre : Clément TURPIN</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250817170000 +0200" stop="20250817170500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Multiplex Ligue 1 à 17h15</title>
+  </programme>
+  <programme start="20250817170500 +0200" stop="20250817171500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Multiplex Ligue 1</title>
+    <sub-title lang="fr">Multiplex Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+3 matchs : 
+Angers / Paris FC
+Auxerre / Lorient
+Metz / Strasbourg</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250817171500 +0200" stop="20250817191500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Multiplex Ligue 1</title>
+    <sub-title lang="fr">Multiplex Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+3 matchs : 
+Angers / Paris FC
+Auxerre / Lorient
+Metz / Strasbourg</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250817191500 +0200" stop="20250817193000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Après-match Multiplex Ligue 1</title>
+    <sub-title lang="fr">Multiplex Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+3 matchs : 
+Angers / Paris FC
+Auxerre / Lorient
+Metz / Strasbourg</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250817193000 +0200" stop="20250817201500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Nantes / Paris-SG à 20h45</title>
+  </programme>
+  <programme start="20250817201500 +0200" stop="20250817204500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Nantes / Paris-SG</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade de la Beaujoire-Louis Fonteneau
+Arbitre : Benoît BASTIEN</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250817204500 +0200" stop="20250817224500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Nantes / Paris-SG</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade de la Beaujoire-Louis Fonteneau
+Arbitre : Benoît BASTIEN</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250817224500 +0200" stop="20250817231500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Après-match Nantes / Paris-SG</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade de la Beaujoire-Louis Fonteneau
+Arbitre : Benoît BASTIEN</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250817231500 +0200" stop="20250818000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250818000000 +0200" stop="20250818060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250818060000 +0200" stop="20250818120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250818120000 +0200" stop="20250818180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250818180000 +0200" stop="20250819000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250819000000 +0200" stop="20250819060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250819060000 +0200" stop="20250819120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250819120000 +0200" stop="20250819180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250819180000 +0200" stop="20250820000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250820000000 +0200" stop="20250820060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250820060000 +0200" stop="20250820120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250820120000 +0200" stop="20250820180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250820180000 +0200" stop="20250821000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250821000000 +0200" stop="20250821060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers demain à 20h45</title>
+  </programme>
+  <programme start="20250821060000 +0200" stop="20250821120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers demain à 20h45</title>
+  </programme>
+  <programme start="20250821120000 +0200" stop="20250821180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers demain à 20h45</title>
+  </programme>
+  <programme start="20250821180000 +0200" stop="20250822000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers demain à 20h45</title>
+  </programme>
+  <programme start="20250822000000 +0200" stop="20250822060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Paris-SG / Angers à 20h45</title>
+  </programme>
+  <programme start="20250822060000 +0200" stop="20250822120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Paris-SG / Angers à 20h45</title>
+  </programme>
+  <programme start="20250822120000 +0200" stop="20250822180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Paris-SG / Angers à 20h45</title>
+  </programme>
+  <programme start="20250822180000 +0200" stop="20250822201500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Paris-SG / Angers à 20h45</title>
+  </programme>
+  <programme start="20250822201500 +0200" stop="20250822204500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Paris-SG / Angers</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Parc des Princes</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250822204500 +0200" stop="20250822224500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Paris-SG / Angers</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Parc des Princes</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250822224500 +0200" stop="20250822233000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Après-match Paris-SG / Angers</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Parc des Princes</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250822233000 +0200" stop="20250823000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre demain à 19h00</title>
+  </programme>
+  <programme start="20250823000000 +0200" stop="20250823060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Nice / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250823060000 +0200" stop="20250823120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Nice / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250823120000 +0200" stop="20250823180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Nice / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250823180000 +0200" stop="20250823185000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Nice / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250823185000 +0200" stop="20250823190000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Nice / Auxerre</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Allianz Riviera</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250823190000 +0200" stop="20250823210000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Nice / Auxerre</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Allianz Riviera</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250823210000 +0200" stop="20250823210500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Lyon / Metz à 21h05</title>
+  </programme>
+  <programme start="20250823210500 +0200" stop="20250823230500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Lyon / Metz</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Groupama Stadium</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250823230500 +0200" stop="20250823233500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Après-match Lyon / Metz</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Groupama Stadium</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250823233500 +0200" stop="20250824000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Marseille / Paris FC demain à 00h00</title>
+  </programme>
+  <programme start="20250824000000 +0200" stop="20250824020000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Marseille / Paris FC</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Orange Vélodrome</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250824020000 +0200" stop="20250824080000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Lorient / Rennes à 15h00</title>
+  </programme>
+  <programme start="20250824080000 +0200" stop="20250824140000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Lorient / Rennes à 15h00</title>
+  </programme>
+  <programme start="20250824140000 +0200" stop="20250824145000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Lorient / Rennes à 15h00</title>
+  </programme>
+  <programme start="20250824145000 +0200" stop="20250824150000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Lorient / Rennes</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Stade Yves-Allainmat</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250824150000 +0200" stop="20250824170000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Lorient / Rennes</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Stade Yves-Allainmat</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250824170000 +0200" stop="20250824170500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Multiplex Ligue 1 à 17h15</title>
+  </programme>
+  <programme start="20250824170500 +0200" stop="20250824171500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Multiplex Ligue 1</title>
+    <sub-title lang="fr">Multiplex Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+3 matchs : 
+Le Havre / Lens
+Strasbourg / Nantes
+Toulouse / Brest</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250824171500 +0200" stop="20250824191500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Multiplex Ligue 1</title>
+    <sub-title lang="fr">Multiplex Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+3 matchs : 
+Le Havre / Lens
+Strasbourg / Nantes
+Toulouse / Brest</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250824191500 +0200" stop="20250824193000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Après-match Multiplex Ligue 1</title>
+    <sub-title lang="fr">Multiplex Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+3 matchs : 
+Le Havre / Lens
+Strasbourg / Nantes
+Toulouse / Brest</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250824193000 +0200" stop="20250824201500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Lille / Monaco à 20h45</title>
+  </programme>
+  <programme start="20250824201500 +0200" stop="20250824204500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Lille / Monaco</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Decathlon Arena – Stade Pierre-Mauroy</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250824204500 +0200" stop="20250824224500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Lille / Monaco</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Decathlon Arena – Stade Pierre-Mauroy</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250824224500 +0200" stop="20250824231500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Après-match Lille / Monaco</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Decathlon Arena – Stade Pierre-Mauroy</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250824231500 +0200" stop="20250825000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250825000000 +0200" stop="20250825060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250825060000 +0200" stop="20250825120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250825120000 +0200" stop="20250825180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250825180000 +0200" stop="20250826000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250826000000 +0200" stop="20250826060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250826060000 +0200" stop="20250826120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250826120000 +0200" stop="20250826180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250826180000 +0200" stop="20250827000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250827000000 +0200" stop="20250827060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250827060000 +0200" stop="20250827120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250827120000 +0200" stop="20250827180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250827180000 +0200" stop="20250828000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250828000000 +0200" stop="20250828060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest demain à 20h45</title>
+  </programme>
+  <programme start="20250828060000 +0200" stop="20250828120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest demain à 20h45</title>
+  </programme>
+  <programme start="20250828120000 +0200" stop="20250828180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest demain à 20h45</title>
+  </programme>
+  <programme start="20250828180000 +0200" stop="20250829000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lens / Brest demain à 20h45</title>
+  </programme>
+  <programme start="20250829000000 +0200" stop="20250829060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Lens / Brest à 20h45</title>
+  </programme>
+  <programme start="20250829060000 +0200" stop="20250829120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Lens / Brest à 20h45</title>
+  </programme>
+  <programme start="20250829120000 +0200" stop="20250829180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Lens / Brest à 20h45</title>
+  </programme>
+  <programme start="20250829180000 +0200" stop="20250829201500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Lens / Brest à 20h45</title>
+  </programme>
+  <programme start="20250829201500 +0200" stop="20250829204500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Lens / Brest</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stade Bollaert-Delelis</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250829204500 +0200" stop="20250829224500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Lens / Brest</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stade Bollaert-Delelis</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250829224500 +0200" stop="20250829233000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Après-match Lens / Brest</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stade Bollaert-Delelis</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250829233000 +0200" stop="20250830000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre demain à 19h00</title>
+  </programme>
+  <programme start="20250830000000 +0200" stop="20250830060000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Nantes / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250830060000 +0200" stop="20250830120000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Nantes / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250830120000 +0200" stop="20250830180000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Nantes / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250830180000 +0200" stop="20250830185000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Nantes / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250830185000 +0200" stop="20250830190000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Avant-match Nantes / Auxerre</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stade de la Beaujoire-Louis Fonteneau</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250830190000 +0200" stop="20250830210000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Nantes / Auxerre</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stade de la Beaujoire-Louis Fonteneau</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250830210000 +0200" stop="20250830210500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Match à venir : Toulouse / Paris-SG à 21h05</title>
+  </programme>
+  <programme start="20250830210500 +0200" stop="20250830230500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Toulouse / Paris-SG</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stadium</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250830230500 +0200" stop="20250830233500 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Après-match Toulouse / Paris-SG</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stadium</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250830233500 +0200" stop="20250831000000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Prochain match : Lorient / Lille demain à 00h00</title>
+  </programme>
+  <programme start="20250831000000 +0200" stop="20250831020000 +0200" channel="Ligue1Plus.fr">
+    <title lang="fr">Lorient / Lille</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stade Yves-Allainmat</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816000000 +0200" stop="20250816060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250816060000 +0200" stop="20250816120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250816120000 +0200" stop="20250816180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250816180000 +0200" stop="20250817000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250817000000 +0200" stop="20250817060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250817060000 +0200" stop="20250817120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250817120000 +0200" stop="20250817180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250817180000 +0200" stop="20250818000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250818000000 +0200" stop="20250818060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250818060000 +0200" stop="20250818120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250818120000 +0200" stop="20250818180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250818180000 +0200" stop="20250819000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250819000000 +0200" stop="20250819060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250819060000 +0200" stop="20250819120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250819120000 +0200" stop="20250819180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250819180000 +0200" stop="20250820000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250820000000 +0200" stop="20250820060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250820060000 +0200" stop="20250820120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250820120000 +0200" stop="20250820180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250820180000 +0200" stop="20250821000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers vendredi à 20h45</title>
+  </programme>
+  <programme start="20250821000000 +0200" stop="20250821060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers demain à 20h45</title>
+  </programme>
+  <programme start="20250821060000 +0200" stop="20250821120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers demain à 20h45</title>
+  </programme>
+  <programme start="20250821120000 +0200" stop="20250821180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers demain à 20h45</title>
+  </programme>
+  <programme start="20250821180000 +0200" stop="20250822000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Paris-SG / Angers demain à 20h45</title>
+  </programme>
+  <programme start="20250822000000 +0200" stop="20250822060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Match à venir : Paris-SG / Angers à 20h45</title>
+  </programme>
+  <programme start="20250822060000 +0200" stop="20250822120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Match à venir : Paris-SG / Angers à 20h45</title>
+  </programme>
+  <programme start="20250822120000 +0200" stop="20250822180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Match à venir : Paris-SG / Angers à 20h45</title>
+  </programme>
+  <programme start="20250822180000 +0200" stop="20250822201500 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Match à venir : Paris-SG / Angers à 20h45</title>
+  </programme>
+  <programme start="20250822201500 +0200" stop="20250822204500 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Avant-match Paris-SG / Angers</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Parc des Princes</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250822204500 +0200" stop="20250822224500 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Paris-SG / Angers</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Parc des Princes</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250822224500 +0200" stop="20250822233000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Après-match Paris-SG / Angers</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Parc des Princes</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250822233000 +0200" stop="20250823000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest le 29 août à 20h45</title>
+  </programme>
+  <programme start="20250823000000 +0200" stop="20250823060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250823060000 +0200" stop="20250823120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250823120000 +0200" stop="20250823180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250823180000 +0200" stop="20250824000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250824000000 +0200" stop="20250824060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250824060000 +0200" stop="20250824120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250824120000 +0200" stop="20250824180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250824180000 +0200" stop="20250825000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250825000000 +0200" stop="20250825060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250825060000 +0200" stop="20250825120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250825120000 +0200" stop="20250825180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250825180000 +0200" stop="20250826000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250826000000 +0200" stop="20250826060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250826060000 +0200" stop="20250826120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250826120000 +0200" stop="20250826180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250826180000 +0200" stop="20250827000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250827000000 +0200" stop="20250827060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250827060000 +0200" stop="20250827120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250827120000 +0200" stop="20250827180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250827180000 +0200" stop="20250828000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest vendredi à 20h45</title>
+  </programme>
+  <programme start="20250828000000 +0200" stop="20250828060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest demain à 20h45</title>
+  </programme>
+  <programme start="20250828060000 +0200" stop="20250828120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest demain à 20h45</title>
+  </programme>
+  <programme start="20250828120000 +0200" stop="20250828180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest demain à 20h45</title>
+  </programme>
+  <programme start="20250828180000 +0200" stop="20250829000000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Prochain match : Lens / Brest demain à 20h45</title>
+  </programme>
+  <programme start="20250829000000 +0200" stop="20250829060000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Match à venir : Lens / Brest à 20h45</title>
+  </programme>
+  <programme start="20250829060000 +0200" stop="20250829120000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Match à venir : Lens / Brest à 20h45</title>
+  </programme>
+  <programme start="20250829120000 +0200" stop="20250829180000 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Match à venir : Lens / Brest à 20h45</title>
+  </programme>
+  <programme start="20250829180000 +0200" stop="20250829201500 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Match à venir : Lens / Brest à 20h45</title>
+  </programme>
+  <programme start="20250829201500 +0200" stop="20250829204500 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Avant-match Lens / Brest</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stade Bollaert-Delelis</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250829204500 +0200" stop="20250829224500 +0200" channel="Ligue1Plus-M1.fr">
+    <title lang="fr">Lens / Brest</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stade Bollaert-Delelis</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816000000 +0200" stop="20250816060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Monaco / Le Havre à 19h00</title>
+  </programme>
+  <programme start="20250816060000 +0200" stop="20250816120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Monaco / Le Havre à 19h00</title>
+  </programme>
+  <programme start="20250816120000 +0200" stop="20250816180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Monaco / Le Havre à 19h00</title>
+  </programme>
+  <programme start="20250816180000 +0200" stop="20250816185000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Monaco / Le Havre à 19h00</title>
+  </programme>
+  <programme start="20250816185000 +0200" stop="20250816190000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Avant-match Monaco / Le Havre</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Louis-II
+Arbitre : Ruddy BUQUET</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250816190000 +0200" stop="20250816210000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Monaco / Le Havre</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Louis-II
+Arbitre : Ruddy BUQUET</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816210000 +0200" stop="20250816211500 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Après-match Monaco / Le Havre</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Louis-II
+Arbitre : Ruddy BUQUET</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250816211500 +0200" stop="20250817000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre le 23 août à 19h00</title>
+  </programme>
+  <programme start="20250817000000 +0200" stop="20250817060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250817060000 +0200" stop="20250817120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250817120000 +0200" stop="20250817180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250817180000 +0200" stop="20250818000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250818000000 +0200" stop="20250818060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250818060000 +0200" stop="20250818120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250818120000 +0200" stop="20250818180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250818180000 +0200" stop="20250819000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250819000000 +0200" stop="20250819060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250819060000 +0200" stop="20250819120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250819120000 +0200" stop="20250819180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250819180000 +0200" stop="20250820000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250820000000 +0200" stop="20250820060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250820060000 +0200" stop="20250820120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250820120000 +0200" stop="20250820180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250820180000 +0200" stop="20250821000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250821000000 +0200" stop="20250821060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250821060000 +0200" stop="20250821120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250821120000 +0200" stop="20250821180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250821180000 +0200" stop="20250822000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250822000000 +0200" stop="20250822060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre demain à 19h00</title>
+  </programme>
+  <programme start="20250822060000 +0200" stop="20250822120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre demain à 19h00</title>
+  </programme>
+  <programme start="20250822120000 +0200" stop="20250822180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre demain à 19h00</title>
+  </programme>
+  <programme start="20250822180000 +0200" stop="20250823000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nice / Auxerre demain à 19h00</title>
+  </programme>
+  <programme start="20250823000000 +0200" stop="20250823060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Nice / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250823060000 +0200" stop="20250823120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Nice / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250823120000 +0200" stop="20250823180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Nice / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250823180000 +0200" stop="20250823185000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Nice / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250823185000 +0200" stop="20250823190000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Avant-match Nice / Auxerre</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Allianz Riviera</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250823190000 +0200" stop="20250823210000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Nice / Auxerre</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Allianz Riviera</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250823210000 +0200" stop="20250823211500 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Après-match Nice / Auxerre</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Allianz Riviera</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250823211500 +0200" stop="20250824000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre le 30 août à 19h00</title>
+  </programme>
+  <programme start="20250824000000 +0200" stop="20250824060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250824060000 +0200" stop="20250824120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250824120000 +0200" stop="20250824180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250824180000 +0200" stop="20250825000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250825000000 +0200" stop="20250825060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250825060000 +0200" stop="20250825120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250825120000 +0200" stop="20250825180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250825180000 +0200" stop="20250826000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250826000000 +0200" stop="20250826060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250826060000 +0200" stop="20250826120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250826120000 +0200" stop="20250826180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250826180000 +0200" stop="20250827000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250827000000 +0200" stop="20250827060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250827060000 +0200" stop="20250827120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250827120000 +0200" stop="20250827180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250827180000 +0200" stop="20250828000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250828000000 +0200" stop="20250828060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250828060000 +0200" stop="20250828120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250828120000 +0200" stop="20250828180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250828180000 +0200" stop="20250829000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre samedi à 19h00</title>
+  </programme>
+  <programme start="20250829000000 +0200" stop="20250829060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre demain à 19h00</title>
+  </programme>
+  <programme start="20250829060000 +0200" stop="20250829120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre demain à 19h00</title>
+  </programme>
+  <programme start="20250829120000 +0200" stop="20250829180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre demain à 19h00</title>
+  </programme>
+  <programme start="20250829180000 +0200" stop="20250830000000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Prochain match : Nantes / Auxerre demain à 19h00</title>
+  </programme>
+  <programme start="20250830000000 +0200" stop="20250830060000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Nantes / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250830060000 +0200" stop="20250830120000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Nantes / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250830120000 +0200" stop="20250830180000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Nantes / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250830180000 +0200" stop="20250830185000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Match à venir : Nantes / Auxerre à 19h00</title>
+  </programme>
+  <programme start="20250830185000 +0200" stop="20250830190000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Avant-match Nantes / Auxerre</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stade de la Beaujoire-Louis Fonteneau</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250830190000 +0200" stop="20250830210000 +0200" channel="Ligue1Plus-M2.fr">
+    <title lang="fr">Nantes / Auxerre</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stade de la Beaujoire-Louis Fonteneau</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816000000 +0200" stop="20250816060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Nice / Toulouse à 21h05</title>
+  </programme>
+  <programme start="20250816060000 +0200" stop="20250816120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Nice / Toulouse à 21h05</title>
+  </programme>
+  <programme start="20250816120000 +0200" stop="20250816180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Nice / Toulouse à 21h05</title>
+  </programme>
+  <programme start="20250816180000 +0200" stop="20250816203500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Nice / Toulouse à 21h05</title>
+  </programme>
+  <programme start="20250816203500 +0200" stop="20250816210500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Avant-match Nice / Toulouse</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Allianz Riviera
+Arbitre : Thomas LEONARD</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250816210500 +0200" stop="20250816230500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Nice / Toulouse</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Allianz Riviera
+Arbitre : Thomas LEONARD</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816230500 +0200" stop="20250816233500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Après-match Nice / Toulouse</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Allianz Riviera
+Arbitre : Thomas LEONARD</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250816233500 +0200" stop="20250817000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz le 23 août à 21h05</title>
+  </programme>
+  <programme start="20250817000000 +0200" stop="20250817060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250817060000 +0200" stop="20250817120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250817120000 +0200" stop="20250817180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250817180000 +0200" stop="20250818000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250818000000 +0200" stop="20250818060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250818060000 +0200" stop="20250818120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250818120000 +0200" stop="20250818180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250818180000 +0200" stop="20250819000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250819000000 +0200" stop="20250819060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250819060000 +0200" stop="20250819120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250819120000 +0200" stop="20250819180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250819180000 +0200" stop="20250820000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250820000000 +0200" stop="20250820060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250820060000 +0200" stop="20250820120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250820120000 +0200" stop="20250820180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250820180000 +0200" stop="20250821000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250821000000 +0200" stop="20250821060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250821060000 +0200" stop="20250821120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250821120000 +0200" stop="20250821180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250821180000 +0200" stop="20250822000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz samedi à 21h05</title>
+  </programme>
+  <programme start="20250822000000 +0200" stop="20250822060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz demain à 21h05</title>
+  </programme>
+  <programme start="20250822060000 +0200" stop="20250822120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz demain à 21h05</title>
+  </programme>
+  <programme start="20250822120000 +0200" stop="20250822180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz demain à 21h05</title>
+  </programme>
+  <programme start="20250822180000 +0200" stop="20250823000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Lyon / Metz demain à 21h05</title>
+  </programme>
+  <programme start="20250823000000 +0200" stop="20250823060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Lyon / Metz à 21h05</title>
+  </programme>
+  <programme start="20250823060000 +0200" stop="20250823120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Lyon / Metz à 21h05</title>
+  </programme>
+  <programme start="20250823120000 +0200" stop="20250823180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Lyon / Metz à 21h05</title>
+  </programme>
+  <programme start="20250823180000 +0200" stop="20250823203500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Lyon / Metz à 21h05</title>
+  </programme>
+  <programme start="20250823203500 +0200" stop="20250823210500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Avant-match Lyon / Metz</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Groupama Stadium</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250823210500 +0200" stop="20250823230500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Lyon / Metz</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Groupama Stadium</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250823230500 +0200" stop="20250823233500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Après-match Lyon / Metz</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Groupama Stadium</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250823233500 +0200" stop="20250824000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG le 30 août à 21h05</title>
+  </programme>
+  <programme start="20250824000000 +0200" stop="20250824060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250824060000 +0200" stop="20250824120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250824120000 +0200" stop="20250824180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250824180000 +0200" stop="20250825000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250825000000 +0200" stop="20250825060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250825060000 +0200" stop="20250825120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250825120000 +0200" stop="20250825180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250825180000 +0200" stop="20250826000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250826000000 +0200" stop="20250826060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250826060000 +0200" stop="20250826120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250826120000 +0200" stop="20250826180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250826180000 +0200" stop="20250827000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250827000000 +0200" stop="20250827060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250827060000 +0200" stop="20250827120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250827120000 +0200" stop="20250827180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250827180000 +0200" stop="20250828000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250828000000 +0200" stop="20250828060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250828060000 +0200" stop="20250828120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250828120000 +0200" stop="20250828180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250828180000 +0200" stop="20250829000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG samedi à 21h05</title>
+  </programme>
+  <programme start="20250829000000 +0200" stop="20250829060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG demain à 21h05</title>
+  </programme>
+  <programme start="20250829060000 +0200" stop="20250829120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG demain à 21h05</title>
+  </programme>
+  <programme start="20250829120000 +0200" stop="20250829180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG demain à 21h05</title>
+  </programme>
+  <programme start="20250829180000 +0200" stop="20250830000000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Prochain match : Toulouse / Paris-SG demain à 21h05</title>
+  </programme>
+  <programme start="20250830000000 +0200" stop="20250830060000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Toulouse / Paris-SG à 21h05</title>
+  </programme>
+  <programme start="20250830060000 +0200" stop="20250830120000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Toulouse / Paris-SG à 21h05</title>
+  </programme>
+  <programme start="20250830120000 +0200" stop="20250830180000 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Toulouse / Paris-SG à 21h05</title>
+  </programme>
+  <programme start="20250830180000 +0200" stop="20250830203500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Match à venir : Toulouse / Paris-SG à 21h05</title>
+  </programme>
+  <programme start="20250830203500 +0200" stop="20250830210500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Avant-match Toulouse / Paris-SG</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stadium</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250830210500 +0200" stop="20250830230500 +0200" channel="Ligue1Plus-M3.fr">
+    <title lang="fr">Toulouse / Paris-SG</title>
+    <sub-title lang="fr">Ligue 1 - 3e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 3e journée
+Stadium</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816000000 +0200" stop="20250816060000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Brest / Lille demain à 15h00</title>
+  </programme>
+  <programme start="20250816060000 +0200" stop="20250816120000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Brest / Lille demain à 15h00</title>
+  </programme>
+  <programme start="20250816120000 +0200" stop="20250816180000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Brest / Lille demain à 15h00</title>
+  </programme>
+  <programme start="20250816180000 +0200" stop="20250817000000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Brest / Lille demain à 15h00</title>
+  </programme>
+  <programme start="20250817000000 +0200" stop="20250817060000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Match à venir : Brest / Lille à 15h00</title>
+  </programme>
+  <programme start="20250817060000 +0200" stop="20250817120000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Match à venir : Brest / Lille à 15h00</title>
+  </programme>
+  <programme start="20250817120000 +0200" stop="20250817145000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Match à venir : Brest / Lille à 15h00</title>
+  </programme>
+  <programme start="20250817145000 +0200" stop="20250817150000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Avant-match Brest / Lille</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Francis-Le Blé
+Arbitre : Clément TURPIN</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250817150000 +0200" stop="20250817170000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Brest / Lille</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Francis-Le Blé
+Arbitre : Clément TURPIN</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250817170000 +0200" stop="20250817171500 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Après-match Brest / Lille</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Francis-Le Blé
+Arbitre : Clément TURPIN</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250817171500 +0200" stop="20250817231500 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes le 24 août à 15h00</title>
+  </programme>
+  <programme start="20250817231500 +0200" stop="20250818000000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes le 24 août à 15h00</title>
+  </programme>
+  <programme start="20250818000000 +0200" stop="20250818060000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250818060000 +0200" stop="20250818120000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250818120000 +0200" stop="20250818180000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250818180000 +0200" stop="20250819000000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250819000000 +0200" stop="20250819060000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250819060000 +0200" stop="20250819120000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250819120000 +0200" stop="20250819180000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250819180000 +0200" stop="20250820000000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250820000000 +0200" stop="20250820060000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250820060000 +0200" stop="20250820120000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250820120000 +0200" stop="20250820180000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250820180000 +0200" stop="20250821000000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250821000000 +0200" stop="20250821060000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250821060000 +0200" stop="20250821120000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250821120000 +0200" stop="20250821180000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250821180000 +0200" stop="20250822000000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250822000000 +0200" stop="20250822060000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250822060000 +0200" stop="20250822120000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250822120000 +0200" stop="20250822180000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250822180000 +0200" stop="20250823000000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes dimanche à 15h00</title>
+  </programme>
+  <programme start="20250823000000 +0200" stop="20250823060000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes demain à 15h00</title>
+  </programme>
+  <programme start="20250823060000 +0200" stop="20250823120000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes demain à 15h00</title>
+  </programme>
+  <programme start="20250823120000 +0200" stop="20250823180000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes demain à 15h00</title>
+  </programme>
+  <programme start="20250823180000 +0200" stop="20250824000000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Prochain match : Lorient / Rennes demain à 15h00</title>
+  </programme>
+  <programme start="20250824000000 +0200" stop="20250824060000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Match à venir : Lorient / Rennes à 15h00</title>
+  </programme>
+  <programme start="20250824060000 +0200" stop="20250824120000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Match à venir : Lorient / Rennes à 15h00</title>
+  </programme>
+  <programme start="20250824120000 +0200" stop="20250824145000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Match à venir : Lorient / Rennes à 15h00</title>
+  </programme>
+  <programme start="20250824145000 +0200" stop="20250824150000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Avant-match Lorient / Rennes</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Stade Yves-Allainmat</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250824150000 +0200" stop="20250824170000 +0200" channel="Ligue1Plus-M4.fr">
+    <title lang="fr">Lorient / Rennes</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Stade Yves-Allainmat</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816000000 +0200" stop="20250816060000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Angers / Paris FC demain à 17h15</title>
+  </programme>
+  <programme start="20250816060000 +0200" stop="20250816120000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Angers / Paris FC demain à 17h15</title>
+  </programme>
+  <programme start="20250816120000 +0200" stop="20250816180000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Angers / Paris FC demain à 17h15</title>
+  </programme>
+  <programme start="20250816180000 +0200" stop="20250817000000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Angers / Paris FC demain à 17h15</title>
+  </programme>
+  <programme start="20250817000000 +0200" stop="20250817060000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Match à venir : Angers / Paris FC à 17h15</title>
+  </programme>
+  <programme start="20250817060000 +0200" stop="20250817120000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Match à venir : Angers / Paris FC à 17h15</title>
+  </programme>
+  <programme start="20250817120000 +0200" stop="20250817170500 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Match à venir : Angers / Paris FC à 17h15</title>
+  </programme>
+  <programme start="20250817170500 +0200" stop="20250817171500 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Avant-match Angers / Paris FC</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Raymond-Kopa
+Arbitre : François LETEXIER</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250817171500 +0200" stop="20250817191500 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Angers / Paris FC</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Raymond-Kopa
+Arbitre : François LETEXIER</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250817191500 +0200" stop="20250817193000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Après-match Angers / Paris FC</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Raymond-Kopa
+Arbitre : François LETEXIER</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250817193000 +0200" stop="20250818000000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens le 24 août à 17h15</title>
+  </programme>
+  <programme start="20250818000000 +0200" stop="20250818060000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250818060000 +0200" stop="20250818120000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250818120000 +0200" stop="20250818180000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250818180000 +0200" stop="20250819000000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819000000 +0200" stop="20250819060000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819060000 +0200" stop="20250819120000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819120000 +0200" stop="20250819180000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819180000 +0200" stop="20250820000000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820000000 +0200" stop="20250820060000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820060000 +0200" stop="20250820120000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820120000 +0200" stop="20250820180000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820180000 +0200" stop="20250821000000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821000000 +0200" stop="20250821060000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821060000 +0200" stop="20250821120000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821120000 +0200" stop="20250821180000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821180000 +0200" stop="20250822000000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822000000 +0200" stop="20250822060000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822060000 +0200" stop="20250822120000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822120000 +0200" stop="20250822180000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822180000 +0200" stop="20250823000000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens dimanche à 17h15</title>
+  </programme>
+  <programme start="20250823000000 +0200" stop="20250823060000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens demain à 17h15</title>
+  </programme>
+  <programme start="20250823060000 +0200" stop="20250823120000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens demain à 17h15</title>
+  </programme>
+  <programme start="20250823120000 +0200" stop="20250823180000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens demain à 17h15</title>
+  </programme>
+  <programme start="20250823180000 +0200" stop="20250824000000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Prochain match : Le Havre / Lens demain à 17h15</title>
+  </programme>
+  <programme start="20250824000000 +0200" stop="20250824060000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Match à venir : Le Havre / Lens à 17h15</title>
+  </programme>
+  <programme start="20250824060000 +0200" stop="20250824120000 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Match à venir : Le Havre / Lens à 17h15</title>
+  </programme>
+  <programme start="20250824120000 +0200" stop="20250824170500 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Match à venir : Le Havre / Lens à 17h15</title>
+  </programme>
+  <programme start="20250824170500 +0200" stop="20250824171500 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Avant-match Le Havre / Lens</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Stade Océane</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250824171500 +0200" stop="20250824191500 +0200" channel="Ligue1Plus-M5.fr">
+    <title lang="fr">Le Havre / Lens</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Stade Océane</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816000000 +0200" stop="20250816060000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Auxerre / Lorient demain à 17h15</title>
+  </programme>
+  <programme start="20250816060000 +0200" stop="20250816120000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Auxerre / Lorient demain à 17h15</title>
+  </programme>
+  <programme start="20250816120000 +0200" stop="20250816180000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Auxerre / Lorient demain à 17h15</title>
+  </programme>
+  <programme start="20250816180000 +0200" stop="20250817000000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Auxerre / Lorient demain à 17h15</title>
+  </programme>
+  <programme start="20250817000000 +0200" stop="20250817060000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Match à venir : Auxerre / Lorient à 17h15</title>
+  </programme>
+  <programme start="20250817060000 +0200" stop="20250817120000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Match à venir : Auxerre / Lorient à 17h15</title>
+  </programme>
+  <programme start="20250817120000 +0200" stop="20250817170500 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Match à venir : Auxerre / Lorient à 17h15</title>
+  </programme>
+  <programme start="20250817170500 +0200" stop="20250817171500 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Avant-match Auxerre / Lorient</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade de L'Abbé-Deschamps
+Arbitre : Abdelatif KHERRADJI</desc>
+    <category lang="fr">Avant-match</category>
+    <icon src="#" />
+  </programme>
+  <programme start="20250817171500 +0200" stop="20250817191500 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Auxerre / Lorient</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade de L'Abbé-Deschamps
+Arbitre : Abdelatif KHERRADJI</desc>
+    <category lang="fr">Football</category>
+    <icon src="#" />
+  </programme>
+  <programme start="20250817191500 +0200" stop="20250817193000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Après-match Auxerre / Lorient</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade de L'Abbé-Deschamps
+Arbitre : Abdelatif KHERRADJI</desc>
+    <category lang="fr">Après-match</category>
+    <icon src="#" />
+  </programme>
+  <programme start="20250817193000 +0200" stop="20250818000000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes le 24 août à 17h15</title>
+  </programme>
+  <programme start="20250818000000 +0200" stop="20250818060000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250818060000 +0200" stop="20250818120000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250818120000 +0200" stop="20250818180000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250818180000 +0200" stop="20250819000000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819000000 +0200" stop="20250819060000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819060000 +0200" stop="20250819120000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819120000 +0200" stop="20250819180000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819180000 +0200" stop="20250820000000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820000000 +0200" stop="20250820060000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820060000 +0200" stop="20250820120000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820120000 +0200" stop="20250820180000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820180000 +0200" stop="20250821000000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821000000 +0200" stop="20250821060000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821060000 +0200" stop="20250821120000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821120000 +0200" stop="20250821180000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821180000 +0200" stop="20250822000000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822000000 +0200" stop="20250822060000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822060000 +0200" stop="20250822120000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822120000 +0200" stop="20250822180000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822180000 +0200" stop="20250823000000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes dimanche à 17h15</title>
+  </programme>
+  <programme start="20250823000000 +0200" stop="20250823060000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes demain à 17h15</title>
+  </programme>
+  <programme start="20250823060000 +0200" stop="20250823120000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes demain à 17h15</title>
+  </programme>
+  <programme start="20250823120000 +0200" stop="20250823180000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes demain à 17h15</title>
+  </programme>
+  <programme start="20250823180000 +0200" stop="20250824000000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Prochain match : Strasbourg / Nantes demain à 17h15</title>
+  </programme>
+  <programme start="20250824000000 +0200" stop="20250824060000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Match à venir : Strasbourg / Nantes à 17h15</title>
+  </programme>
+  <programme start="20250824060000 +0200" stop="20250824120000 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Match à venir : Strasbourg / Nantes à 17h15</title>
+  </programme>
+  <programme start="20250824120000 +0200" stop="20250824170500 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Match à venir : Strasbourg / Nantes à 17h15</title>
+  </programme>
+  <programme start="20250824170500 +0200" stop="20250824171500 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Avant-match Strasbourg / Nantes</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Stade de la Meinau
+Arbitre : ° </desc>
+    <category lang="fr">Avant-match</category>
+    <icon src="#" />
+  </programme>
+  <programme start="20250824171500 +0200" stop="20250824191500 +0200" channel="Ligue1Plus-M6.fr">
+    <title lang="fr">Strasbourg / Nantes</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Stade de la Meinau
+Arbitre : ° </desc>
+    <category lang="fr">Football</category>
+    <icon src="#" />
+  </programme>
+  <programme start="20250816000000 +0200" stop="20250816060000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Metz / Strasbourg demain à 17h15</title>
+  </programme>
+  <programme start="20250816060000 +0200" stop="20250816120000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Metz / Strasbourg demain à 17h15</title>
+  </programme>
+  <programme start="20250816120000 +0200" stop="20250816180000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Metz / Strasbourg demain à 17h15</title>
+  </programme>
+  <programme start="20250816180000 +0200" stop="20250817000000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Metz / Strasbourg demain à 17h15</title>
+  </programme>
+  <programme start="20250817000000 +0200" stop="20250817060000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Match à venir : Metz / Strasbourg à 17h15</title>
+  </programme>
+  <programme start="20250817060000 +0200" stop="20250817120000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Match à venir : Metz / Strasbourg à 17h15</title>
+  </programme>
+  <programme start="20250817120000 +0200" stop="20250817170500 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Match à venir : Metz / Strasbourg à 17h15</title>
+  </programme>
+  <programme start="20250817170500 +0200" stop="20250817171500 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Avant-match Metz / Strasbourg</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Saint-Symphorien
+Arbitre : Mathieu VERNICE</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250817171500 +0200" stop="20250817191500 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Metz / Strasbourg</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Saint-Symphorien
+Arbitre : Mathieu VERNICE</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250817191500 +0200" stop="20250817193000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Après-match Metz / Strasbourg</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade Saint-Symphorien
+Arbitre : Mathieu VERNICE</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250817193000 +0200" stop="20250818000000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest le 24 août à 17h15</title>
+  </programme>
+  <programme start="20250818000000 +0200" stop="20250818060000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250818060000 +0200" stop="20250818120000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250818120000 +0200" stop="20250818180000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250818180000 +0200" stop="20250819000000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819000000 +0200" stop="20250819060000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819060000 +0200" stop="20250819120000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819120000 +0200" stop="20250819180000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250819180000 +0200" stop="20250820000000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820000000 +0200" stop="20250820060000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820060000 +0200" stop="20250820120000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820120000 +0200" stop="20250820180000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250820180000 +0200" stop="20250821000000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821000000 +0200" stop="20250821060000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821060000 +0200" stop="20250821120000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821120000 +0200" stop="20250821180000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250821180000 +0200" stop="20250822000000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822000000 +0200" stop="20250822060000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822060000 +0200" stop="20250822120000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822120000 +0200" stop="20250822180000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250822180000 +0200" stop="20250823000000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest dimanche à 17h15</title>
+  </programme>
+  <programme start="20250823000000 +0200" stop="20250823060000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest demain à 17h15</title>
+  </programme>
+  <programme start="20250823060000 +0200" stop="20250823120000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest demain à 17h15</title>
+  </programme>
+  <programme start="20250823120000 +0200" stop="20250823180000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest demain à 17h15</title>
+  </programme>
+  <programme start="20250823180000 +0200" stop="20250824000000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Prochain match : Toulouse / Brest demain à 17h15</title>
+  </programme>
+  <programme start="20250824000000 +0200" stop="20250824060000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Match à venir : Toulouse / Brest à 17h15</title>
+  </programme>
+  <programme start="20250824060000 +0200" stop="20250824120000 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Match à venir : Toulouse / Brest à 17h15</title>
+  </programme>
+  <programme start="20250824120000 +0200" stop="20250824170500 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Match à venir : Toulouse / Brest à 17h15</title>
+  </programme>
+  <programme start="20250824170500 +0200" stop="20250824171500 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Avant-match Toulouse / Brest</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Stadium</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250824171500 +0200" stop="20250824191500 +0200" channel="Ligue1Plus-M7.fr">
+    <title lang="fr">Toulouse / Brest</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Stadium</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250816000000 +0200" stop="20250816060000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Nantes / Paris-SG demain à 20h45</title>
+  </programme>
+  <programme start="20250816060000 +0200" stop="20250816120000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Nantes / Paris-SG demain à 20h45</title>
+  </programme>
+  <programme start="20250816120000 +0200" stop="20250816180000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Nantes / Paris-SG demain à 20h45</title>
+  </programme>
+  <programme start="20250816180000 +0200" stop="20250817000000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Nantes / Paris-SG demain à 20h45</title>
+  </programme>
+  <programme start="20250817000000 +0200" stop="20250817060000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Match à venir : Nantes / Paris-SG à 20h45</title>
+  </programme>
+  <programme start="20250817060000 +0200" stop="20250817120000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Match à venir : Nantes / Paris-SG à 20h45</title>
+  </programme>
+  <programme start="20250817120000 +0200" stop="20250817180000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Match à venir : Nantes / Paris-SG à 20h45</title>
+  </programme>
+  <programme start="20250817180000 +0200" stop="20250817201500 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Match à venir : Nantes / Paris-SG à 20h45</title>
+  </programme>
+  <programme start="20250817201500 +0200" stop="20250817204500 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Avant-match Nantes / Paris-SG</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade de la Beaujoire-Louis Fonteneau
+Arbitre : Benoît BASTIEN</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250817204500 +0200" stop="20250817224500 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Nantes / Paris-SG</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade de la Beaujoire-Louis Fonteneau
+Arbitre : Benoît BASTIEN</desc>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20250817224500 +0200" stop="20250817231500 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Après-match Nantes / Paris-SG</title>
+    <sub-title lang="fr">Ligue 1 - 1re journée</sub-title>
+    <desc lang="fr">Ligue 1 - 1re journée
+Stade de la Beaujoire-Louis Fonteneau
+Arbitre : Benoît BASTIEN</desc>
+    <category lang="fr">Après-match</category>
+  </programme>
+  <programme start="20250817231500 +0200" stop="20250818000000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco le 24 août à 20h45</title>
+  </programme>
+  <programme start="20250818000000 +0200" stop="20250818060000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250818060000 +0200" stop="20250818120000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250818120000 +0200" stop="20250818180000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250818180000 +0200" stop="20250819000000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250819000000 +0200" stop="20250819060000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250819060000 +0200" stop="20250819120000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250819120000 +0200" stop="20250819180000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250819180000 +0200" stop="20250820000000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250820000000 +0200" stop="20250820060000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250820060000 +0200" stop="20250820120000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250820120000 +0200" stop="20250820180000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250820180000 +0200" stop="20250821000000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250821000000 +0200" stop="20250821060000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250821060000 +0200" stop="20250821120000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250821120000 +0200" stop="20250821180000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250821180000 +0200" stop="20250822000000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250822000000 +0200" stop="20250822060000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250822060000 +0200" stop="20250822120000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250822120000 +0200" stop="20250822180000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250822180000 +0200" stop="20250823000000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco dimanche à 20h45</title>
+  </programme>
+  <programme start="20250823000000 +0200" stop="20250823060000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco demain à 20h45</title>
+  </programme>
+  <programme start="20250823060000 +0200" stop="20250823120000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco demain à 20h45</title>
+  </programme>
+  <programme start="20250823120000 +0200" stop="20250823180000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco demain à 20h45</title>
+  </programme>
+  <programme start="20250823180000 +0200" stop="20250824000000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Prochain match : Lille / Monaco demain à 20h45</title>
+  </programme>
+  <programme start="20250824000000 +0200" stop="20250824060000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Match à venir : Lille / Monaco à 20h45</title>
+  </programme>
+  <programme start="20250824060000 +0200" stop="20250824120000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Match à venir : Lille / Monaco à 20h45</title>
+  </programme>
+  <programme start="20250824120000 +0200" stop="20250824180000 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Match à venir : Lille / Monaco à 20h45</title>
+  </programme>
+  <programme start="20250824180000 +0200" stop="20250824201500 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Match à venir : Lille / Monaco à 20h45</title>
+  </programme>
+  <programme start="20250824201500 +0200" stop="20250824204500 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Avant-match Lille / Monaco</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Decathlon Arena – Stade Pierre-Mauroy</desc>
+    <category lang="fr">Avant-match</category>
+  </programme>
+  <programme start="20250824204500 +0200" stop="20250824224500 +0200" channel="Ligue1Plus-M8.fr">
+    <title lang="fr">Lille / Monaco</title>
+    <sub-title lang="fr">Ligue 1 - 2e journée</sub-title>
+    <desc lang="fr">Ligue 1 - 2e journée
+Decathlon Arena – Stade Pierre-Mauroy</desc>
+    <category lang="fr">Football</category>
+  </programme>
+</tv>
